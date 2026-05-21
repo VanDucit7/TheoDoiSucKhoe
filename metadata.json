@@ -1,0 +1,6 @@
+{
+  "name": "Theo Dõi Sức Khỏe",
+  "description": "Ứng dụng theo dõi sức khỏe toàn diện: nước uống, bước chân, giấc ngủ, cân nặng, nhịp tim và được tư vấn sức khỏe cá nhân hóa bởi AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
