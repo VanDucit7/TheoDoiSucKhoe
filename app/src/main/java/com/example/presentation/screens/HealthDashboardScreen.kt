@@ -915,7 +915,7 @@ fun HeartRateTrackerCard(
         targetValue = 1.15f,
         animationSpec = infiniteRepeatable(
             animation = tween(
-                durationMillis = if (lastItem != null) (60000 / lastItem.bpm) else 800,
+                durationMillis = 800,
                 easing = FastOutSlowInEasing
             ),
             repeatMode = RepeatMode.Reverse
